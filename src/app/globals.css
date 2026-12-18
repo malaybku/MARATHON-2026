@@ -1,0 +1,73 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --brand-red: #e31e24;
+  --brand-green: #62c52b;
+  --brand-blue: #182eab;
+  --brand-navy: #101828;
+}
+
+body {
+  color: var(--brand-navy);
+  background: #f6f7fb;
+}
+
+.font-bengali {
+  font-family: var(--font-noto-bengali), sans-serif;
+}
+
+.glass {
+  background: rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border: 1px solid rgba(255, 255, 255, 0.16);
+}
+
+.glass-light {
+  background: rgba(255, 255, 255, 0.86);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(16, 24, 40, 0.06);
+}
+
+.hero-gradient {
+  background:
+    radial-gradient(1200px 500px at 15% 10%, rgba(230, 57, 63, 0.35), transparent 60%),
+    radial-gradient(900px 500px at 85% 20%, rgba(24, 46, 171, 0.4), transparent 60%),
+    radial-gradient(800px 600px at 50% 100%, rgba(98, 197, 43, 0.25), transparent 65%),
+    linear-gradient(180deg, #101828 0%, #131c33 60%, #101828 100%);
+}
+
+.text-shimmer {
+  background: linear-gradient(90deg, #ffffff 20%, #ffd7d8 40%, #d3f7bf 60%, #ffffff 80%);
+  background-size: 200% auto;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  animation: shimmer 4s linear infinite;
+}
+
+.leaflet-container {
+  z-index: 0;
+}
+
+input[type="file"]::file-selector-button {
+  margin-right: 12px;
+  border: 0;
+  background: #182eab;
+  color: white;
+  padding: 8px 14px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+@media print {
+  .no-print {
+    display: none !important;
+  }
+  body {
+    background: white;
+  }
+}
